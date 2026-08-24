@@ -43,7 +43,7 @@ public enum SKOSFormatExt implements SKOSFormat {
 
     RDFXML("RDFXML") ,
 
-    TURTRLE("TURTLE"),
+    TURTLE("TURTLE"),
 
     OWLXML("OWLXML"),
 
